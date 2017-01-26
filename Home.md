@@ -1,1 +1,1 @@
-More information to come.
+Welcome to the tsubame wiki!
