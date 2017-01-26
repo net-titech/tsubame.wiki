@@ -11,5 +11,5 @@ Further things you need before using this guide:
 
 # General Information
 Few things to note before working on Tsubame:
-* Most tsubame interactive nodes have no external internet access (intra-networking only). If you need to do a git pull or download external files, you will need to use a proxy server provided by titech.
+* Most interactive nodes on Tsubame have no external internet access (intra-networking only). If you need to do a git pull or download external files, you will need to use a proxy server provided by titech. Please refer to this (guide)[#] for further details.
 * Interactive nodes are limited to small tasks only (CPU usage not exceeding 30 mins).
