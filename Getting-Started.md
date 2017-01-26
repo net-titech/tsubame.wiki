@@ -1,0 +1,1 @@
+An in-depth Tsubame 2.5 English guide can be found [here](http://tsubame.gsic.titech.ac.jp/docs/guides/tsubame2/html_en/index.html). This repository is meant to provide a summarized guide for Tsubame 2.5. Additionally, should you have any difficulties and require assistance in English, you can create an issue and we will try to help. Anyone is welcome to contribute to this wiki.
