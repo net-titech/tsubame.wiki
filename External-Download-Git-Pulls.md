@@ -20,7 +20,7 @@ It is necessary to connect to node `t2a006170` before permitted to utilize Tokyo
     $ ssh t2a006170
     ```
 
-3. You should be connected to `t2a006170` without requiring any username or password. Now, you can perform your downloads and submit the necessary jobs.
+3. You should be connected to `t2a006170` without requiring any username or password. Now, you can perform your downloads and submit jobs to compute nodes.
 
 # Example 1: External File Download
 
