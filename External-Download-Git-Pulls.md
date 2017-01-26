@@ -1,6 +1,6 @@
 Interactive nodes on Tsubame are not connected to the internet. If you need to access to external files, you will need to access it through TokyoTech's proxy server or transfer the files via `scp` or `rsync` from a local network (inside TokyoTech or via VPN). Presently, only node `t2a006170` can connect to the proxy server.
 
-**Proxy Server URL:** `proxy.noc.titech.ac.jp:3128`
+**Proxy Server:** `proxy.noc.titech.ac.jp:3128`
 
 # Initial Step
 
