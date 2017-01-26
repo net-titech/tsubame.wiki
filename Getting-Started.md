@@ -11,6 +11,6 @@ Further things you need before using this guide:
 
 # General Information
 Few things to note before working on Tsubame:
-* Most interactive nodes on Tsubame have no internet access (local network only). If you need to do a git pull or download external files, you will need to use a proxy server provided by TokyoTech. Please refer to this [guide](External-Download-and-Git-Pulls) for further details.
+* Most interactive nodes on Tsubame have no internet access (local network only). If you need to do a git pull or download external files, you will need to use a proxy server provided by TokyoTech. Please refer to this [guide](External-Downloads-and-Git-Pulls) for further details.
 * Interactive nodes are limited to small tasks only (CPU usage not exceeding 30 mins).
 * You can connect to Tsubame from outside. However, to do so, you must upload your SSH Public Key. Password based logins are disabled. This is a highly recommended setup.
