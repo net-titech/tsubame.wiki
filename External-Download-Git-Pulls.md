@@ -26,13 +26,13 @@ It is necessary to connect to node `t2a006170` before permitted to utilize Tokyo
 
 This example describes the steps for downloading files externally. Change the url accordingly.
 
-1. In node `t2a006170`, you can download an external file by appending `http_proxy` argument as so, replacing `<file url>` with the respective file url:
+1. In node `t2a006170`, you can download an external file by appending `http_proxy` argument as so
 
     ```sh
     $ ssh wget <file url> -e use_proxy=on -e http_proxy=proxy.noc.titech.ac.jp:3128
     ```
 
-    for instance,
+    Replace `<file url>` with the respective file url. For instance,
 
     ```sh
     $ ssh wget http://speedtest.reliableservers.com/100MBtest.bin -e use_proxy=on -e http_proxy=proxy.noc.titech.ac.jp:3128
